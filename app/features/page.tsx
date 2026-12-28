@@ -44,7 +44,7 @@ const ILLUSTRATED_FEATURES = [
     {
         title: "Nutrition Guidance",
         description: "Get practical, healthy meal tips tailored for you and your baby.",
-        image: "/assets/images/nutrition-guidance.svg",
+        image: "/assets/images/nutrition-guidance.png",
     },
     {
         title: "Community, Groups & Polls",
@@ -54,27 +54,27 @@ const ILLUSTRATED_FEATURES = [
     {
         title: "Appointments",
         description: "Keep track of antenatal and clinic visits so you never miss a checkup.",
-        image: "/assets/images/appointments.svg",
+        image: "/assets/images/appointments.png",
     },
     {
         title: "Mental Wellbeing",
         description: "Check in on your mood and get gentle support for emotional wellbeing.",
-        image: "/assets/images/mental-wellbeing.svg",
+        image: "/assets/images/mental-wellbeing.png",
     },
     {
         title: "Pregnancy Journal",
         description: "Save private memories, bump photos, and milestones along your journey.",
-        image: "/assets/images/pregnancy-journal.svg",
+        image: "/assets/images/pregnancy-journal.png",
     },
     {
         title: "Walk & Step Tracker",
         description: "Track gentle daily walks and step goals designed for pregnancy.",
-        image: "/assets/images/walk-tracker.svg",
+        image: "/assets/images/walk-tracker.png",
     },
     {
         title: "Weekly Summaries",
         description: "Review your weekly pregnancy progress, logs, and health highlights at a glance.",
-        image: "/assets/images/weekly-summaries.svg",
+        image: "/assets/images/weekly-summaries.png",
     },
 ];
 
