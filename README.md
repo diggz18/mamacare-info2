@@ -6,7 +6,7 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
+# orr
 yarn devv
 # or
 pnpm dev
