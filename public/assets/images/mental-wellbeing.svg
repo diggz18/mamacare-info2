@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="petalSide" x1="60" y1="90" x2="180" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48B87E"/>
+      <stop offset="100%" stop-color="#145F39"/>
+    </linearGradient>
+    <linearGradient id="petalCenter" x1="128" y1="54" x2="128" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF7EF"/>
+      <stop offset="65%" stop-color="#BBE6CD"/>
+      <stop offset="100%" stop-color="#76C799"/>
+    </linearGradient>
+    <radialGradient id="heart" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FFE49E"/>
+      <stop offset="55%" stop-color="#F2B84B"/>
+      <stop offset="100%" stop-color="#C47D19"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="208" rx="74" ry="13" fill="url(#shadow)"/>
+  <!-- Outer lotus petals -->
+  <path d="M128 192C78 190 46 154 48 112C76 112 108 136 128 192Z" fill="url(#petalSide)"/>
+  <path d="M128 192C178 190 210 154 208 112C180 112 148 136 128 192Z" fill="url(#petalSide)"/>
+  <!-- Mid petals -->
+  <path d="M128 192C92 174 74 134 86 90C110 104 124 138 128 192Z" fill="#238E58"/>
+  <path d="M128 192C164 174 182 134 170 90C146 104 132 138 128 192Z" fill="#238E58"/>
+  <!-- Center lotus petal -->
+  <path d="M128 194C96 164 96 106 128 58C160 106 160 164 128 194Z" fill="url(#petalCenter)"/>
+  <!-- Warm glowing heart -->
+  <path d="M128 158C128 158 98 139 98 118C98 106 107 98 117 98C123 98 126.5 101.5 128 105C129.5 101.5 133 98 139 98C149 98 158 106 158 118C158 139 128 158 128 158Z" fill="url(#heart)"/>
+  <ellipse cx="113" cy="112" rx="5" ry="3" transform="rotate(-30 113 112)" fill="#FFFFFF" opacity="0.5"/>
+</svg>

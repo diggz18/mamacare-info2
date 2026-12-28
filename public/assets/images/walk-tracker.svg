@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shoeBody" x1="48" y1="86" x2="206" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34B171"/>
+      <stop offset="65%" stop-color="#1A7A4A"/>
+      <stop offset="100%" stop-color="#0E4A2C"/>
+    </linearGradient>
+    <linearGradient id="sole" x1="40" y1="166" x2="216" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D4E0D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="202" rx="82" ry="13" fill="url(#shadow)"/>
+  <!-- Step trail dots -->
+  <circle cx="54" cy="92" r="7" fill="#A8DFBE"/>
+  <circle cx="76" cy="76" r="9" fill="#5AC189"/>
+  <circle cx="104" cy="68" r="11" fill="#1A7A4A"/>
+  <!-- Sneaker upper -->
+  <path d="M52 162C52 132 62 104 82 96C94 91 106 112 126 114C144 116 154 102 164 106C184 114 206 138 206 162H52Z" fill="url(#shoeBody)"/>
+  <!-- Laces -->
+  <path d="M132 114L146 106M142 122L156 114M152 130L166 122" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <!-- Side accent -->
+  <path d="M76 144C96 144 118 134 138 124" stroke="#A7E8C3" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Cushioned white sole -->
+  <rect x="44" y="158" width="168" height="26" rx="13" fill="url(#sole)"/>
+</svg>

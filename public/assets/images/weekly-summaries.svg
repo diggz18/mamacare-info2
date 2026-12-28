@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="42" y1="54" x2="214" y2="202" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F2F7F4"/>
+      <stop offset="100%" stop-color="#D2E0D8"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="128" y1="108" x2="128" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2FA567" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2FA567" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="star" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFE69A"/>
+      <stop offset="65%" stop-color="#E7A734"/>
+      <stop offset="100%" stop-color="#AD7012"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="208" rx="80" ry="13" fill="url(#shadow)"/>
+  <!-- Progress card -->
+  <rect x="42" y="54" width="172" height="144" rx="24" fill="url(#card)"/>
+  <!-- Subtle header bars -->
+  <rect x="66" y="76" width="68" height="10" rx="5" fill="#1A7A4A" opacity="0.22"/>
+  <rect x="66" y="94" width="44" height="8" rx="4" fill="#1A7A4A" opacity="0.12"/>
+  <!-- Rising wellness curve -->
+  <path d="M66 168C86 164 96 138 118 140C138 142 152 114 188 108V174H66V168Z" fill="url(#chartFill)"/>
+  <path d="M66 168C86 164 96 138 118 140C138 142 152 114 188 108" stroke="#1A7A4A" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="188" cy="108" r="8" fill="#1A7A4A"/>
+  <!-- Floating gold star badge -->
+  <circle cx="186" cy="72" r="24" fill="url(#star)"/>
+  <path d="M186 58L190 66.5L199 67.8L192.5 74.2L194 83.2L186 79L178 83.2L179.5 74.2L173 67.8L182 66.5L186 58Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cover" x1="58" y1="44" x2="196" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2FA567"/>
+      <stop offset="65%" stop-color="#1A7A4A"/>
+      <stop offset="100%" stop-color="#0E4A2C"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="58" y1="44" x2="80" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#135C37"/>
+      <stop offset="100%" stop-color="#0A3A22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE49E"/>
+      <stop offset="100%" stop-color="#C98A22"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="214" rx="70" ry="12" fill="url(#shadow)"/>
+  <!-- Pages edge -->
+  <rect x="64" y="48" width="132" height="160" rx="18" fill="#EFEAE0"/>
+  <!-- Book cover -->
+  <rect x="58" y="44" width="132" height="156" rx="18" fill="url(#cover)"/>
+  <path d="M58 62C58 52.06 66.06 44 76 44H84V200H76C66.06 200 58 191.94 58 182V62Z" fill="url(#spine)"/>
+  <!-- Polaroid photo peeking -->
+  <g transform="rotate(10 162 110)">
+    <rect x="128" y="64" width="66" height="76" rx="10" fill="#FFFFFF"/>
+    <rect x="135" y="71" width="52" height="46" rx="6" fill="#DCEEE3"/>
+    <circle cx="152" cy="88" r="7" fill="#F2B84B"/>
+    <path d="M137 113L153 98L165 108L174 100L185 113H137Z" fill="#2A935B"/>
+  </g>
+  <!-- Gold bookmark ribbon -->
+  <path d="M98 158H118V214L108 204L98 214V158Z" fill="url(#gold)"/>
+  <!-- Heart emblem on cover -->
+  <path d="M118 140C118 140 100 128 100 115C100 107.5 106 102 112 102C115.5 102 117.2 104 118 106C118.8 104 120.5 102 124 102C130 102 136 107.5 136 115C136 128 118 140 118 140Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>
