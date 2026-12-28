@@ -19,7 +19,6 @@
       <stop offset="100%" stop-color="#C47D19"/>
     </radialGradient>
   </defs>
-  <rect width="256" height="256" fill="#FFFFFF"/>
   <ellipse cx="128" cy="208" rx="74" ry="13" fill="url(#shadow)"/>
   <!-- Outer lotus petals -->
   <path d="M128 192C78 190 46 154 48 112C76 112 108 136 128 192Z" fill="url(#petalSide)"/>

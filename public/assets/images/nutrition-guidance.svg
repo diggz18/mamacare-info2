@@ -34,7 +34,6 @@
       <stop offset="100%" stop-color="#8C132D"/>
     </radialGradient>
   </defs>
-  <rect width="256" height="256" fill="#FFFFFF"/>
   <ellipse cx="128" cy="212" rx="74" ry="14" fill="url(#shadow)"/>
   <!-- Leafy greens behind -->
   <path d="M84 128C66 94 74 62 104 54C122 72 122 106 106 128Z" fill="url(#avoOuter)"/>

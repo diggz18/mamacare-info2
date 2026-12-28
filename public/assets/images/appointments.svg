@@ -24,7 +24,6 @@
       <stop offset="100%" stop-color="#0E4A2C"/>
     </radialGradient>
   </defs>
-  <rect width="256" height="256" fill="#FFFFFF"/>
   <ellipse cx="128" cy="214" rx="76" ry="13" fill="url(#shadow)"/>
   <!-- Calendar base -->
   <rect x="48" y="58" width="160" height="148" rx="26" fill="url(#calBody)"/>

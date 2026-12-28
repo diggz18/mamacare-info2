@@ -19,7 +19,6 @@
       <stop offset="100%" stop-color="#AD7012"/>
     </radialGradient>
   </defs>
-  <rect width="256" height="256" fill="#FFFFFF"/>
   <ellipse cx="128" cy="208" rx="80" ry="13" fill="url(#shadow)"/>
   <!-- Progress card -->
   <rect x="42" y="54" width="172" height="144" rx="24" fill="url(#card)"/>

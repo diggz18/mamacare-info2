@@ -14,7 +14,6 @@
       <stop offset="100%" stop-color="#D4E0D9"/>
     </linearGradient>
   </defs>
-  <rect width="256" height="256" fill="#FFFFFF"/>
   <ellipse cx="128" cy="202" rx="82" ry="13" fill="url(#shadow)"/>
   <!-- Step trail dots -->
   <circle cx="54" cy="92" r="7" fill="#A8DFBE"/>
